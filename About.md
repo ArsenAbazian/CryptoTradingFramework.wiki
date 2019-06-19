@@ -8,9 +8,9 @@ CryptoTradingFramework allows you to create various applications for crypto exch
 * e.t.c
 
 It supports exchanges: (actively developing)
-Poliniex
-Bittrex
-Binance
-Bitmex
+* Poloniex
+* Bittrex
+* Binance
+* Bitmex
 
 Based on this framework **PoloniexClient** application allows you to manually trade on these exchanges. It also contains classic arbitrage monitoring, statistical arbitrage monitoring, different strategies. PoloniexClient allows you to grab and save historical data from exchanges and then apply them for strategies simulation. This application is under development.
