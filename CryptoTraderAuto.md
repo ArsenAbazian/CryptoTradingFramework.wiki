@@ -10,6 +10,7 @@ Use some other instruments.
 When the application starts it first check for API keys for every exchange and shows you Account window if some of API keys are missed. 
 
 Here is the window:
-[Api Keys Window](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-ApiKeysForm.png)
+
+![Api Keys Window](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-ApiKeysForm.png)
 
 You can skip this step and do not add any API key related to your accounts, by pressing the Cancel button. However, if you want to trade using this application you need to add corresponding API keys. **Highly **recommended do not enable **withdraw ** operation for this keys for your security.
