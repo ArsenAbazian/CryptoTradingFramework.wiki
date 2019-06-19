@@ -1,0 +1,3 @@
+The most common case when you use CryptoTraderAuto is working with strategies. These can be predefined strategies (and not finished) created by me or strategies, created by you, based on predefined. Strategies window can be navigated through **Strategies** MenuItem from the main toolbar.
+
+![Strategies Menu Item](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-StrategiesMenuItem.png)
