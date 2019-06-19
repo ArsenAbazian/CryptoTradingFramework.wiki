@@ -15,7 +15,7 @@ Here is the window:
 
 You can skip this step and do not want to add any API key related to your accounts for a security reason, by pressing the Cancel button. In this case, you will have access to all features such as backtesting, monitoring, analyze except trading. However, if you want to trade using this application you need to add corresponding API keys. 
 
-[How to add API keys to your application.](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-ApiKeyWindowInAction.mp4)
+[How to add API keys to your application.](https://youtu.be/sPqIK2Db60U)
 
 **Highly** recommended do not enable **withdraw** operation for this keys for your security.
 
