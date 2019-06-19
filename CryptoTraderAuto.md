@@ -6,7 +6,7 @@ Monitor statistical arbitrage possibilities
 Add predefined strategies, configure them, make backtesting on historical data and then run time in real-time.
 Use some other instruments.
 
-## First start
+## First start/API keys window
 When the application starts it first check for API keys for every exchange and shows you Account window if some of API keys are missed. 
 
 Here is the window:
