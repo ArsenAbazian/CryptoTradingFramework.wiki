@@ -16,3 +16,5 @@ You can skip this step and do not want to add any API key related to your accoun
 **Note**, that you can access to API Keys window at any time through the following MenuItem:
 
 ![How to reach API key window from the application](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-ApiKeyWindowMenuItem.png)
+
+Next: [StrategiesCollection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection)
