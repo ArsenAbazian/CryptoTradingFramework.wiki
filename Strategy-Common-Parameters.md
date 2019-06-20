@@ -1,6 +1,6 @@
 ![Strategy Configuration Window](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-CommonStrategyParams.png)
 
-This window contains two tab pages: **Common** and **Strategy Specific**. The first one the **Common** tab page contains settings which are common for all strategies. Well almost for all strategies :). These settings include:
+The **Common** tab page contains settings which are common for all strategies. Well almost for all strategies :). These settings include:
 
 * Name of newly created strategy. This name will be displayed in the list of strategies in Strategies Collection Window.
 * Max Allowed Deposit - the amount of your deposit, which the strategy has the right to spend on open positions. As you can create several strategies, you can split your deposit between them. For example, your deposit is $1000. You have two strategies. You specify $300 for one strategy and $700 for another. Or you have one strategy but you do not want to use all your deposit but 10%. So you specify $100 for strategy.
