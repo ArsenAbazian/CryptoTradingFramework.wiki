@@ -12,4 +12,4 @@ Use some other instruments.
 * [Strategies Collection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection)
 * [Predefined Strategies](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Predefined-Strategies)
 * [TaSimpleStrategy](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy)
-*[Configure New TaSimpleStrategy Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Configure-TaSimpleStrategy-parameters)
+* [Configure New TaSimpleStrategy Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Configure-TaSimpleStrategy-parameters)
