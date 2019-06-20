@@ -13,4 +13,7 @@ TaSimpleStrategy based on simple technical analysis. It actively uses support an
 ![PingPong](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-PP-Example.png)
 
 Yes, that's simple.
- 
+
+Here is how to add a new **TaSimpleStrategy**:
+
+![AddTaSimpleStrategy](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-AddTaStrategy.png)
