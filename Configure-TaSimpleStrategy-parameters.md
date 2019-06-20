@@ -11,3 +11,4 @@ This window contains two tab pages: **Common** and **Strategy Specific**. The fi
 * Demo Mode - specifies whether the strategy should simulate trading operations, or should make real trading. This value can be changed in [Strategies Collection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection-Window) on the fly as well.
 * Description - specifies additional description text. Just for your needs. 
 * Telegram Chat Id - specifies chat channel ID, which will be used for sending notifications to the specified telegram channel. The easiest way to do this - is to press **Register** button and follow the instructions.
+* Enable Telegram Notifications - disables or enables telegram notifications for specified strategy. Can also be changed on the fly in [Strategies Collection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection-Window) 
