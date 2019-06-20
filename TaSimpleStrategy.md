@@ -17,3 +17,5 @@ Yes, that's simple.
 Here is how to add a new **TaSimpleStrategy**:
 
 ![AddTaSimpleStrategy](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-AddTaStrategy.png)
+
+Next: [Configure New TaSimpleStrategy Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Configure-TaSimpleStrategy-parameters)
