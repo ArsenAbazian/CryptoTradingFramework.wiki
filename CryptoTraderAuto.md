@@ -8,5 +8,6 @@ Use some other instruments.
 
 ![CryptoTraderAuto](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-AtGlance.png)
 
-* [First Start / API keys window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/First-Start---API-Keys-Window)
-* [Strategies Collection](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection)
+* [First Start / API keys Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/First-Start---API-Keys-Window)
+* [Strategies Collection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection)
+* [Predefined Strategies](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Predefined-Strategies)
