@@ -27,4 +27,4 @@ Below the toolbar, you will find active collection list. Here is the common look
 As you can see, each strategy in the list, besides obvious fields also has **Enabled**, **Demo Mode** and **Notifications** fields. You can change the values of these fields at any time, even in runtime. The **Enabled** field allows you to enable/disable strategy. If the strategy is disabled it will not work in real-time, so it will not loose or earn money for you :). Demo Mode allows strategy fully work at run-time and collect analyze data, however, it will **simulate trading**. This means that it will not make real trading on exchange but will behave as it does. :)
 The third field **Notification** will allow or disallow strategy to send a actions notification to your telegram app channel. For example, send a notification when it makes a trade or some signal on buy/sell appears.
 
-Next: Add New Strategy
+Next: [Add New Strategy](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Add-New-Strategy)
