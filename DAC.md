@@ -1,1 +1,1 @@
-test
+![DAC In Action](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-DAC.png)
