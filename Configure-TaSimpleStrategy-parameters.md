@@ -15,7 +15,7 @@ As you can see the tab page is split into two parts. The first one contains a ta
 The second part contains tabs with grouped parameters: 
 
 * [Common](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-Common-Parameters)
-* BreakUp
+* [BreakUp](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakUp-Parameters)
 * BreakDown
 * PingPong 
 
