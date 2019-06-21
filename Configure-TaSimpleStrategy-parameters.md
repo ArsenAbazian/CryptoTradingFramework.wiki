@@ -11,3 +11,5 @@ The second tab page contains parameters specific to the TaSimpleStrategy. Take a
 As you can see the tab page is split into two parts. The first one contains a table of tickers to trade for. The second one contains 4 tab pages with other parameters. For strategy correct working you should specify trading ticker. Please add ticker like in the video below.
 
 ![Adding Ticker](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-AddTicker.gif)
+
+Next: [TaSimpleStrategy Common Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-Common-Parameters)
