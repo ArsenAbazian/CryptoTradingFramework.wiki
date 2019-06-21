@@ -5,7 +5,7 @@ TaSimpleStrategy BreakUp parameters used to configure the part of the strategy's
 * **Enable** - allows your strategy to detect resistance breaks. If Enable=true resistance breaks will be detected and corresponding long positions will be open. Otherwise if Enable=false, the strategy will do nothing.
 * **AllowedDepositPc** specifies the amount of deposit in percent which the strategy can use to open long position triggered by BreakUp signal. For example, MaxAllowedDeposit for strategy is $2000, AllowedDepositPc=20, this means that strategy open a long position for $400 when it receives a BreakUp signal.
 * **MinBreakValue** specifies the minimum price change from the last resistance level, which triggers BreakUp.
-* **MaxBreakValue** specifies the maximum price change from the last resistance level, which can trigger BreakUp, if by some reason strategy was not able to open position and price goes too high - there may be too risky to go long. 
+* **MaxBreakValue** specifies the maximum price change from the last resistance level, which can trigger BreakUp, if by some reason strategy was not able to open position and price goes too high - there may be too risky to go long. Please refer to the [BreakUp Min/Max](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/BreakUp-Min-Max-Price) article for greater details.
 
 ![BreakUp Min/Max](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-BreakUpMinMax.png)
 
