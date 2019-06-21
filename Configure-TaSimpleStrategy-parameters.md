@@ -12,4 +12,4 @@ As you can see the tab page is split into two parts. The first one contains a ta
 
 ![Adding Ticker](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-AddTicker.gif)
 
-Next: [TaSimpleStrategy Common Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-Common-Parameters)
+Next: [TaSimpleStrategy Common Parameters Configuration](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-Common-Parameters)
