@@ -10,3 +10,4 @@ TaSimpleStrategy BreakUp parameters used to configure the part of the strategy's
 * **TrailingStopLossPc** - specifies the value in percent from the highest price after open position. The picture below shows the trailing mechanism in action (green line is the current price, the red one is the close price updated by trailing mechanism):
 
 ![Trailing](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy_TrailingInAction.png)
+You can refer to the [Trailing](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Trailing) article.
