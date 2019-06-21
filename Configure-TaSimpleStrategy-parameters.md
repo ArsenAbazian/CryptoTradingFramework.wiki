@@ -17,6 +17,6 @@ The second part contains tabs with grouped parameters:
 * [Common](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-Common-Parameters)
 * [BreakUp](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakUp-Parameters)
 * [BreakDown](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakDown-Parameters)
-* PingPong 
+* [PingPong](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-PingPong-Parameters) 
 
 Next: [TaSimpleStrategy Common Parameters Configuration](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-Common-Parameters)
