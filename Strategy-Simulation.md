@@ -6,4 +6,4 @@ Simulation test strategy's working on historical data. The only parameter which 
 ![Simulation Configuration](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-SimulatonConfigWindow.png)
 
 At the start of simulation the application first downloads or updates historical data, and then use it to send data to strategy and simulate it's working. After that, it will show a window with the simulation's result data, so you can see how much your strategy earns :), analyze how much correct it detects signals with specified parameters.
-Next: 
+Next: [Strategy Simulation Result Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Simulation-Result-Window)
