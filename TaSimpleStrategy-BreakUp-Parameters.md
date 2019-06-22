@@ -16,3 +16,5 @@ TaSimpleStrategy BreakUp parameters used to configure the part of the strategy's
 * **DCAEndPercent**
 * **DCAEndAmountFraction**
 * **DCALevelCount** - all these parameters are used to control DCA algorithm. Please refer to the [DCA article](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/DCA) for a better understanding of what is it and how it works.
+
+Next: Configure [BreakDown Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakDown-Parameters)
