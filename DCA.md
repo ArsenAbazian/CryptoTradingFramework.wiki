@@ -12,10 +12,10 @@ On the picture above you can see three orange lines on the chart. These are DCA 
 You may ask why strategy spend 20% of DCA deposit on the first line and 33% on the second line, and what is the DCA deposit amount equal. In the current version, the total amount of DCA deposit is always equal the amount of opened long position, i.e. if strategy receives BreakDown signal and opens a long position for $200 it will spend up to $200 for DCA **if needed**. Now, how DCA split its deposit between DCA levels: the algorithm is controlled by **DCAStartAmountFraction** and **DCAEndAmountFraction** and **DCALevelCount**. Having these values, the algorithm first calculates fractions for all lines and then normalizes fraction values.
 
 ### DCA calculation example
-**DCA Deposit** = $400
-**DCAStartAmountFraction** = 30
-**DCAEndAmountFraction** = 90
-**DCALevelCount** = 3
+* **DCA Deposit** = 00
+* **DCAStartAmountFraction** = 30
+* **DCAEndAmountFraction** = 90
+* **DCALevelCount** = 3
 
 So will be three DCA lines: 
 1. with 30% of the deposit amount
