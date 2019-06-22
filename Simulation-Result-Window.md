@@ -18,4 +18,6 @@ This tab contains a data grid, displaying all positions opened by strategy durin
 * Earned - the total amount of earned money for this position
 * Profit - Earned - Spent
 * Value Preview - shows preview chart with the price changing from position open time to close time. Clicking by this cell shows a window with a more detailed chart for the price changing and also shows DCA lines, Trailing and the close price.
+
 ![OpenedPosition Chart](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto_SimulationValuePreviewWindow.png)
+On this picture, the green line is the current price, orange lines are the DCA level lines and the blue one is the position close price.
