@@ -1,3 +1,5 @@
+These parameters are used for the BreakDown signal. To better understand what is it please refer to the [TaSimpleStrategy](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy) article.
+
 ![BreakDown Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-BreakDownParameters.png)
 
 Well, this is the so-called BreakDown part of strategy logic. It allows you to detect the following situation (I like to call it "Red Waterfall"): 
