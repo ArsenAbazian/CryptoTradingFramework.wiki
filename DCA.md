@@ -5,6 +5,5 @@ OK DCA is the not correct abbreviature for crypto trading :). DCA is the [Dollar
 * **DCAStartPercent** - specifies the price down change in percent, from the price when the long position was open. When the price reaches this value, the strategy will open the first additional position.
 * **DCALevelCount** - specifies maximum additional position's count.
 * **DCAEndPercent** - specifies the lower bound of price change in percent, from the price when the long position was open. This is the last level when the strategy will open an additional position.
-On the picture above you can see three orange lines on the chart. These are DCA levels. As you can see price after opening 
-the long position went down and reaches the first DCA level, and strategy opens additional long position with an amount of 
+On the picture above you can see three orange lines on the chart. These are DCA levels. As you can see price after opening the long position went down and reaches the first DCA level, and strategy opens an additional long position with an amount of 20% of DCA deposit. Then the price went down more and reaches the second DCA level. And strategy opens one more long position with an amount of 33 of DCA deposit. And then trendline changes and the price went up and 
 
