@@ -21,3 +21,11 @@ This tab contains a data grid, displaying all positions opened by strategy durin
 
 ![OpenedPosition Chart](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto_SimulationValuePreviewWindow.png)
 On this picture, the green line is the current price, orange lines are the DCA level lines and the blue one is the position close price.
+
+Each of these fields can be sorted and filtered. Here is how you can do these:
+**Sorting**
+![Sorting](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Sorting.gif)
+
+**Filtering**
+![Filtering 1](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Filtering.gif)
+![Filtering 2](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Filtering2.gif)
