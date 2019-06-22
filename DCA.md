@@ -18,14 +18,14 @@ You may ask why strategy spend 20% of DCA deposit on the first line and 33% on t
 **DCALevelCount** = 3
 
 So will be three DCA lines: 
-1 - with 30% of the deposit amount
-2 - with 60% of the deposit amount (interpolated)
-3 - with 90% of the deposit amount
+1. with 30% of the deposit amount
+2. with 60% of the deposit amount (interpolated)
+3. with 90% of the deposit amount
 
 Normalization: 
-1 - 30% / (30% + 60% + 90%) * 100% = 16.7%
-2 - 60% / (30% + 60% + 90%) * 100% = 33.3%
-3 - 90% / (30% + 60% + 90%) * 100% = 50.0%
+1. first line amount = 30% / (30% + 60% + 90%) * 100% = 16.7%
+2. second line amount = 60% / (30% + 60% + 90%) * 100% = 33.3%
+3. third line amount = 90% / (30% + 60% + 90%) * 100% = 50.0%
 
 So DCA will spend 16.7% of DCA deposit when the price reaches the first DCA line, 33.3% when the prices reach the second line and 50% when the price reach the last line.
 
