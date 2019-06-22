@@ -20,3 +20,4 @@ Most of the parameters used to control the BreakDown algorithm are identical to 
 
 So please refer to the [BreakUp Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakUp-Parameters) article to understand what these parameters do.
 
+The only one specific parameter is the **MinSupportBreakValue**. 
