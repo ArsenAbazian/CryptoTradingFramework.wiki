@@ -1,4 +1,4 @@
-TaSimpleStrategy BreakUp parameters used to configure the part of the strategy's logic, which detects the resistance breaks. 
+TaSimpleStrategy BreakUp parameters used to configure the part of the strategy's logic, which detects the resistance breaks. o better understand what is it please refer to the [TaSimpleStrategy](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy) article.
 
 ![BreakUp Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-BreakUpParameters.png)
 
