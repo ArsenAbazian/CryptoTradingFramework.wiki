@@ -18,3 +18,13 @@ Most of the parameters used to control the PingPong algorithm are identical to t
 * **DCALevelCount**
 
 So please refer to the [BreakUp Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakUp-Parameters) article to understand what these parameters do.
+
+The other parameters, related to PingPong:
+* **MinimalPriceRangeInPc** - specifies minimal price range in percent of current price between support and resistance.
+* **HighBoundPc** - specifies the hight bound of the price range (near resistance level) reaching which the strategy will close position.
+* **LowBoundPc** - specifies the low bound of the price range (near support level) reaching which the strategy will open a long position.
+* **SupportLevelLenght** - specifies minimal support level length in candle items, after which strategy can detect PingPong.
+
+The picture with explanation :) 
+![PingPong](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-PingPongInAction.png)
+
