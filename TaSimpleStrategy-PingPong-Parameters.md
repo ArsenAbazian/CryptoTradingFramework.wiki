@@ -25,6 +25,8 @@ The other parameters, related to PingPong:
 * **LowBoundPc** - specifies the low bound of the price range (near support level) reaching which the strategy will open a long position.
 * **SupportLevelLenght** - specifies minimal support level length in candle items, after which strategy can detect PingPong.
 
-The picture with explanation :) 
+The picture with an explanation of first three parameters:) 
 ![PingPong](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-PingPongInAction.png)
 
+And this is how **SupportLevelLength** works: 
+![SupportLevelLength](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-SupportLevelLength.png)
