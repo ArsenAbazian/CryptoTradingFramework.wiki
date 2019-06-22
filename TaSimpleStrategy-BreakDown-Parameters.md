@@ -20,4 +20,4 @@ Most of the parameters used to control the BreakDown algorithm are identical to 
 
 So please refer to the [BreakUp Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakUp-Parameters) article to understand what these parameters do.
 
-The only one specific parameter is the **MinSupportBreakValue**. 
+The only one specific parameter is the **MinSupportBreakValue**. This parameter specifies price change from the last support level. Reaching this value TaSimpleStategy threats as BreakDown signal. For example, the last support level is 8000, MinSupportBreakValue = 200 when the price goes lower than 8000 - 200 = 7800, TaSimpleStrategy will detect BreakDown. That's it. Please note **the value for this parameter is specified in base currency, not in percent.**
