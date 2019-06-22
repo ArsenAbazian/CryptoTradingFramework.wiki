@@ -28,4 +28,5 @@ Each of these fields can be sorted and filtered. Here is how you can do these:
 
 **Filtering**
 ![Filtering 1](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Filtering.gif)
+**Filtering**
 ![Filtering 2](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Filtering2.gif)
