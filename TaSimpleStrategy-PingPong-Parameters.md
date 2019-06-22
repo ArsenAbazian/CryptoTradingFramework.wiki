@@ -1,1 +1,1 @@
-test
+![PingPong Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/TaSimpleStrategy-PingPongParameters.png)
