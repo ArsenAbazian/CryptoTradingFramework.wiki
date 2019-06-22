@@ -9,7 +9,9 @@ OK DCA is the not correct abbreviature for crypto trading :). DCA is the [Dollar
 * **DCALevelCount** - specifies maximum additional position's count.
 
 On the picture above you can see three orange lines on the chart. These are DCA levels. As you can see price after opening the long position went down and reaches the first DCA level, and strategy opens an additional long position with an amount of 20% of DCA deposit. Then the price went down more and reaches the second DCA level. And strategy opens one more long position with an amount of 33 of DCA deposit. And then trendline changes and the price went up and strategy closes the main long position and two DCA positions.
-You may ask why strategy spend 20% of DCA deposit on the first line and 33% on the second line, and what is the DCA deposit amount equal. In the current version, the total amount of DCA deposit is always equal the amount of opened long position, i.e. if strategy receives BreakDown signal and opens a long position for $200 it will spend up to $200 for DCA **if needed**. Now, how DCA split its deposit between DCA levels: the algorithm is controlled by **DCAStartAmountFraction** and **DCAEndAmountFraction** and **DCALevelCount**. Having these values, the algorithm first calculates fractions for all lines and then normalizes fraction values.
+You may ask why strategy spend 20% of DCA deposit on the first line and 33% on the second line, and what is the DCA deposit amount equal?
+
+In the current version, **the total amount of DCA deposit is always equal the amount of opened long position**, i.e. if strategy receives BreakDown signal and opens a long position for $200 it will spend up to $200 for DCA **if needed**. Now, how DCA split its deposit between DCA levels: the algorithm is controlled by **DCAStartAmountFraction** and **DCAEndAmountFraction** and **DCALevelCount**. Having these values, the algorithm first calculates fractions for all lines and then normalizes fraction values.
 
 ### DCA calculation example
 * **DCA Deposit** = 00
