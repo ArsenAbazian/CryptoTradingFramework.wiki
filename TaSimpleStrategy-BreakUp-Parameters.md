@@ -11,3 +11,8 @@ TaSimpleStrategy BreakUp parameters used to configure the part of the strategy's
 * **MinProfitPc** - specifies the value in percent from open price. Used to calculate the close price. For example, a long position opened at $8000. MinProfitPc is 10%. When price reaches 8000 + 8000 * 10 / 100 = 8800, the strategy will close position.
 * **AllowTrailing** - allows the strategy to use [Trailing](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Trailing) mechanism for the opened position.
 * **TrailingStopLossPc** - specifies the value in percent from the highest price after open position. This parameter is used for [Trailing](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Trailing).
+* **DCAStartPercent**
+* **DCAStartAmountFraction**
+* **DCAEndPercent**
+* **DCAEndAmountFraction**
+* **DCALevelCount** - all these parameters are used to control DCA algorithm. Please refer to the [DCA article](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/DCA) for a better understanding of what is it and how it works.
