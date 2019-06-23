@@ -13,3 +13,7 @@ Use some other instruments.
 * [Predefined Strategies](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Predefined-Strategies)
     * [TaSimpleStrategy](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy)
         * [Configure TaSimpleStrategy Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Configure-TaSimpleStrategy-parameters)
+            * [Common Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-Common-Parameters)
+            * [BreakUp Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakUp-Parameters)
+            * [BreakDown Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakDown-Parameters)
+            * [PingPong Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-PingPong-Parameters)
