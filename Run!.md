@@ -1,3 +1,3 @@
-Ok, after you created your strategy, configured its parameters, tested on historical data and completely sure, time to run the strategy in real-time and wait for it earns money for you. Just press Run! button on Strategies Collection Window Main Toolbar. Remember, you can always check strategy's data by pressing the ShowData button.
+Ok, after you created your strategy, configured its parameters, tested on historical data and completely sure, time to run the strategy in real-time and wait for it earns money for you. Just press Run! button on Strategies Collection Window Main Toolbar. Remember, you can always check the strategy's data by pressing the ShowData button. When strategy runs in the real-time mode it saves all the opened position's data, so you did not lose this info and start from the beginning if something bad happens to your local machine. 
 
 Good Luck!
