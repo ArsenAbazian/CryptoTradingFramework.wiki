@@ -19,3 +19,5 @@ Use some other instruments.
             * [PingPong Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-PingPong-Parameters)
         * [Strategy Simulation](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategy-Simulation)
         * [Check Simulation Results](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Simulation-Result-Window)
+            * [Opened Positions](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/OpenedPositions-TabPage)
+            * [Data Visualisation](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Chart-TabPage)
