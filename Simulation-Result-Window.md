@@ -28,10 +28,6 @@ Each of these fields can be sorted and filtered. Here is how you can do these:
 <br>
 **Filtering**
 <br>
-<img src="https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Filtering.gif" width="400">
-<br>
-**Filtering**
-<br>
 <img src="https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Filtering2.gif" width="400">
 
 You can also double click on the row and on the Chart Tab Page the corresponded candlestick will be navigated. The video below shows you how to do this:
