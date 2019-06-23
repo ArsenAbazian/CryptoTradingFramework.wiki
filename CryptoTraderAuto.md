@@ -29,3 +29,4 @@ Use some other instruments.
 * **Some Useful Tool You May Use**
     * [Deposites Summary](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Deposites-Summary)
     * [Active Connections Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Active-Connections-Window)
+    * [Application Themes](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Thousand-of-Skins)
