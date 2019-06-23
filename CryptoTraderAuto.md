@@ -21,6 +21,7 @@ Use some other instruments.
         * [Check Simulation Results](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Simulation-Result-Window)
             * [Opened Positions](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/OpenedPositions-TabPage)
             * [Data Visualisation](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Chart-TabPage)
+        * [Run!](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Run!)
 * **Some Interesting Things You Have To Know**
     * [Trailing](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Trailing)
     * [Stop-Loss](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/StopLoss)
