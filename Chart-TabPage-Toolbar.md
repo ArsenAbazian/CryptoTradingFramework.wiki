@@ -8,5 +8,7 @@ This toolbar contains commands, which helps you easily navigates through signals
 * **Navigation Editor** - allows you to navigate through selected data item, one by one, or quickly jumps to data with the specified index. In this case please enter the desired value into the editor's text box area.
 * **FilterEvents** - allows you to filter signals by their values. For example, you want only "RW" signal tooltips remain on the screen. The video below shows you how to do that:
 ![FilterEvents](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Chart-FilterEvents.gif)
-
+* **Show Histogram** - allows you to show a histogram for the selected data item, for example for the spread between support and resistance.
+![Histogramm](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Chart-ShowHistogramm.gif)
+On the picture below displayed histogram of resistance-support spread in percents of the current price (x-axis).
 
