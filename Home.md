@@ -1,14 +1,15 @@
 Welcome to the CryptoTradingFramework wiki.
 
-CryptoTradingFramework allows you to create various applications for crypto exchanges.
+![CryptoTraderAuto](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-AtGlance.png)
 
+CryptoTradingFramework allows you to create various applications for crypto exchanges.
 * Monitoring
 * Backtesting
 * Analysis
 * Trading Bots
 * e.t.c
-It supports exchanges: (actively developing)
 
+It supports exchanges: (actively developing)
 * Poloniex
 * Bittrex
 * Binance
