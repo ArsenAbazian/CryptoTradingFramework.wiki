@@ -22,6 +22,7 @@ This tab contains a data grid, displaying all positions opened by strategy durin
 On this picture, the green line is the current price, orange lines are the DCA level lines and the blue one is the position close price.
 
 Each of these fields can be sorted and filtered. Here is how you can do these:
+<br>
 **Sorting**
 <br>
 <img src="https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Sorting.gif" width="400">
