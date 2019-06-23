@@ -22,6 +22,6 @@ Use some other instruments.
             * [Opened Positions](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/OpenedPositions-TabPage)
             * [Data Visualisation](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Chart-TabPage)
 * Some Interesting Things You Have To Know
-    * [Trailing] (https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Trailing)
-    * [Stop-Loss] (https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/StopLoss)
-    * [DCA] (https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/DCA)
+    * [Trailing](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Trailing)
+    * [Stop-Loss](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/StopLoss)
+    * [DCA](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/DCA)
