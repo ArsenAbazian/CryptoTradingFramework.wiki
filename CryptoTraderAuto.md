@@ -17,3 +17,5 @@ Use some other instruments.
             * [BreakUp Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakUp-Parameters)
             * [BreakDown Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-BreakDown-Parameters)
             * [PingPong Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy-PingPong-Parameters)
+        * [Strategy Simulation](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategy-Simulation)
+        * [Check Simulation Results](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Simulation-Result-Window)
