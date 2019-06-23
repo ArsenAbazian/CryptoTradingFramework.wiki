@@ -6,7 +6,7 @@ What data will be shown and how it will be organized depends on the strategy. Th
 
 For this strategy data organized into two panes. On the first pane candlesticks, support and resistance levels and signals are shown. The second pane shows your available deposit, current loss and earned money.
 
-Signals are visualized like **tooltip** on the chart. They are related to the candlesticks. Tooltips are interactive. If you click on it the tooltip will be shown, which contains information about all the opened and closed positions for selected candlestick. Almost always there are pair of tooltips. One for the open position and one for the close. When you click on one of them, the second tooltip also will be highlighted, like on the picture below.
+Signals are visualized like **tooltip** on the chart. They are related to the candlesticks. Tooltips are interactive. If you click on it the tooltip will be shown, which contains information about all the opened and closed positions for selected candlestick. Almost always there are pair of tooltips. One for the open position and one for the close. When you **click** on one of them, the second tooltip also will be highlighted, like on the picture below.
 
 ![ToolTip](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Chart-OpenedPosition-ToolTip.png)
 
@@ -18,4 +18,7 @@ And finally, tooltips showed for [https://github.com/ArsenAbazian/CryptoTradingF
 
 ![ToolTip Orange](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Chart-OpenedPosition-ToolTip-Orange.png)
 
-When you click on open position tooltip and for this position also DCA positions were opened, all the corresponding tooltips will be highlighted.
+When you **click** on open position tooltip and for this position also DCA positions were opened, all the corresponding tooltips will be highlighted.
+
+When you make **double-click** on the tooltip the window with opened position history will be shown on the screen.
+![DetailChart](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/Chart-ShowDetailChart.gif)
