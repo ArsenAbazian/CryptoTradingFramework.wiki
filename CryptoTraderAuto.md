@@ -9,7 +9,7 @@ Use some other instruments.
 ![CryptoTraderAuto](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-AtGlance.png)
 
 * [First Start / API keys Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/First-Start---API-Keys-Window)
-* [Strategies Collection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection)
+* [Strategies Collection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection-Window)
 * [Predefined Strategies](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Predefined-Strategies)
     * [TaSimpleStrategy](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy)
         * [Configure TaSimpleStrategy Parameters](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Configure-TaSimpleStrategy-parameters)
