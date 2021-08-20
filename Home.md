@@ -17,5 +17,7 @@ It supports exchanges: (actively developing)
 
 Based on this framework [CryptoTraderAuto](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/CryptoTraderAuto) application allows you to trade both manually or use a trading bot, based on different strategies. It also contains classic arbitrage monitoring, statistical arbitrage monitoring, different strategies. PoloniexClient allows you to grab and save historical data from exchanges and then apply them for strategies simulation. **This application is under development.**
 
+The project actively uses DevExpress WinForms Components. Please refer [How To Install DevExpress WinForm Components](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/How-to-install-DevExpress-components.) article to know how to install this suite on your machine and update the project. 
+
 * [English version.](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/About)
 
