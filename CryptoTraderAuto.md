@@ -10,6 +10,7 @@ Use some other instruments.
 ![](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/ClassicArbitrageInAction.png)
 
 * [First Start / API keys Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/First-Start---API-Keys-Window)
+* [Classic Arbitrage Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Classic-Arbitrage-Window)
 * [Strategies Collection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection-Window)
 * [Predefined Strategies](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Predefined-Strategies)
     * [TaSimpleStrategy](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/TaSimpleStrategy)
