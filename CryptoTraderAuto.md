@@ -7,6 +7,7 @@ Add predefined strategies, configure them, make backtesting on historical data a
 Use some other instruments.
 
 ![CryptoTraderAuto](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/CryptoTraderAuto-AtGlance.png)
+![](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/ClassicArbitrageInAction.png)
 
 * [First Start / API keys Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/First-Start---API-Keys-Window)
 * [Strategies Collection Window](https://github.com/ArsenAbazian/CryptoTradingFramework/wiki/Strategies-Collection-Window)
