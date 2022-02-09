@@ -63,6 +63,16 @@ For each ticker, the context menu allowed with following items:
 1. Show Ticker Chart On: list of exchange
 2. Show History On: list of exchange
 
+## Ticker Chart
+Ticker Chart Form displayed lowest ask/highest bid charts for every exchange.
+
+Картинка
+
+## Ticker History
+Ticker History Form displayed the lowest ask/highest bid information for arbitrage.
+
+Картинка
+
 Just right-click on the table row for showing this context menu. These two commands are also allowed from the View / Filter group on the toolbar panel.
 
 ### Show Positive Profits
