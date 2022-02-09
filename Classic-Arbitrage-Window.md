@@ -13,13 +13,13 @@ To check classic arbitrage possibilities one should select which exchanges to mo
 
 After selecting desired exchanges and markets, you press the OK button, and a list of available tickers will be displayed on the screen:
 
-
+![AllTickers](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/ClassicArbitrageUnfilteredTickets.png)
 
 You can remove unneeded tickers in two ways: 
 1. Select tickers and click **Remove Selected** button
 2. Select tickers and click **Remove Unselected** button
 
-![Tickers](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/ClassicArbitrageInAction.png)
+![Filtered](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/ClassicArbitrageTickersFiltered.png)
 
 Now you can click **Save** or **Save As** button to save the final configuration.
 
@@ -42,7 +42,7 @@ Tickers list displays classic arbitrage information:
 
 If there is no classic arbitrage possibility for the ticker, most of this information will equal zero. Sometimes when there is a possibility, Max Profit can be less than zero. That's also ok. But sometimes happen when MaxProfit is positive :). In this case, you will get telegram notifications with links on exchanges. After that, you can manually make arbitrate operations. i.e. buy on one exchange and at the same time sell on another. To do this press **Try Arbitrage** button. Or you can buy on one exchange, then transfer this currency on another and then sell. This is right when you do not have a deposit on both exchanges (most probably). To do this, use commands from the **Manual Arbitrage** group. 
 
-Картинка из Manual Arbitrage
+![Manual Arbitrage PageGroup](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/ClassicArbitrageToolbarPanel.png)
 
 So:
 1. Click Buy Lowest Ask, wait for the operation to be completed.
@@ -63,17 +63,15 @@ For each ticker, the context menu allowed with following items:
 1. Show Ticker Chart On: list of exchange
 2. Show History On: list of exchange
 
+Just right-click on the table row for showing this context menu. These two commands are also allowed from the View / Filter group on the toolbar panel.
+
 ## Ticker Chart
 Ticker Chart Form displayed lowest ask/highest bid charts for every exchange.
 
-Картинка
+![Ticker Chart](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/ClassicArbitrageTickerChart.png)
 
 ## Ticker History
 Ticker History Form displayed the lowest ask/highest bid information for arbitrage.
-
-Картинка
-
-Just right-click on the table row for showing this context menu. These two commands are also allowed from the View / Filter group on the toolbar panel.
 
 ### Show Positive Profits
 This command filters table rows for showing only rows which have positive profit. Most time it will be an empty list :)
@@ -90,7 +88,7 @@ This commands to just what declared in their caption :)
 ### Minimal Profit Spread
 For the selected ticker, you can calculate the spread needed to get minimal profit.
 
-Картинка калькулятора
+![Calculator](https://github.com/ArsenAbazian/CryptoTradingFramework/blob/master/Help/ClassicArbitrageSpreadCalculator.png)
 
 ### Update Bot
 Update Telegram Bot. Click this button if you do not receive a notification for some reason.
